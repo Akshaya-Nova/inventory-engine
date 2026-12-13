@@ -1,0 +1,4 @@
+type,sku,name,price,quantity,expiry_date,warranty_months
+Item,B-100,Notebook,45.5,15,,
+ElectronicItem,E-300,USB cable,199.0,8,,12
+PerishableItem,F-200,Milk,30.0,10,2099-01-01,

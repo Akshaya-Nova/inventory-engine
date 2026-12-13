@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Notebook",
+    "price": 45.5,
+    "quantity": 15,
+    "sku": "B-100",
+    "type": "Item"
+  },
+  {
+    "name": "USB cable",
+    "price": 199.0,
+    "quantity": 8,
+    "sku": "E-300",
+    "type": "ElectronicItem",
+    "warranty_months": 12
+  },
+  {
+    "expiry_date": "2099-01-01",
+    "name": "Milk",
+    "price": 30.0,
+    "quantity": 10,
+    "sku": "F-200",
+    "type": "PerishableItem"
+  }
+]
